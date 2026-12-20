@@ -65,7 +65,7 @@ jobs:
       - name: Build, Tag and Push to ECR
         if: github.event_name == 'push'
         env:
-          ECR_URI: 486554618331.dkr.ecr.ap-southeast-2.amazonaws.com/my-node.js-image
+          ECR_URI:  550229218046.dkr.ecr.ap-southeast-2.amazonaws.com/my-node.js-image
           IMAGE_TAG: ${{ github.sha }}
         run: |
           docker tag my-app:$IMAGE_TAG $ECR_URI:$IMAGE_TAG
